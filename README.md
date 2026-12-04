@@ -34,4 +34,4 @@ g++ calculator.cpp -o calculator
 ```
 
 ## Author
-SHIVA PRASAADH R
+SONALI S
